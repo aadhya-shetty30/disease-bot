@@ -1,0 +1,37 @@
+version: "3.1"
+
+rules:
+
+# Rule for greeting
+- rule: Greet user
+  steps:
+  - intent: greet
+  - action: utter_greet
+
+# Rule to provide disease information directly
+- rule: Provide disease info
+  steps:
+  - intent: ask_disease_info
+  - action: action_disease_info
+  - action: utter_ask_followup
+
+# Rule for symptom-based diagnosis
+- rule: Diagnose based on reported symptoms
+  steps:
+  - intent: report_symptoms
+  - action: action_check_disease
+  - action: utter_ask_followup
+
+# Rule for user affirm after follow-up question
+- rule: User wants more info
+  steps:
+  - intent: affirm
+  - action: action_disease_info 
+  - action: utter_ask_followup  # provide the disease info
+  # No need to ask follow-up again here
+
+# Rule for user deny after follow-up question
+- rule: User does not want more info
+  steps:
+  - intent: deny
+  - action: utter_goodbye

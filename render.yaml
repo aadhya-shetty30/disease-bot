@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: disease-bot
+    env: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: rasa run --enable-api --port 10000 --credentials credentials.yml --endpoints endpoints.yml
+    envVars:
+      - key: PORT
+        value: 10000
+
+  - type: worker
+    name: disease-bot-actions
+    env: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: rasa run actions --port 5055

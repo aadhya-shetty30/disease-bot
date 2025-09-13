@@ -1,0 +1,34 @@
+{
+  "diseases": {
+    "dengue": {
+      "symptoms": ["fever", "headache", "joint pain", "rash", "nausea", "vomiting"],
+      "prevention": ["use mosquito repellent", "wear long sleeves", "avoid standing water", "use mosquito nets"],
+      "treatment": ["drink fluids", "rest", "paracetamol for fever", "seek medical care if severe"]
+    },
+    "malaria": {
+      "symptoms": ["fever", "chills", "sweating", "headache", "nausea", "vomiting"],
+      "prevention": ["use mosquito nets", "use insect repellent", "avoid mosquito-prone areas", "take antimalarial drugs if traveling"],
+      "treatment": ["antimalarial medications", "rest", "fluids"]
+    },
+    "typhoid": {
+      "symptoms": ["fever", "weakness", "stomach pain", "headache", "loss of appetite"],
+      "prevention": ["drink clean water", "wash hands regularly", "avoid street food", "get vaccinated"],
+      "treatment": ["antibiotics", "fluids", "rest"]
+    },
+    "cholera": {
+      "symptoms": ["diarrhea", "vomiting", "dehydration", "muscle cramps"],
+      "prevention": ["drink clean water", "eat properly cooked food", "wash hands", "vaccination"],
+      "treatment": ["oral rehydration salts", "fluids", "antibiotics in severe cases"]
+    },
+    "covid": {
+      "symptoms": ["fever", "cough", "fatigue", "loss of taste or smell", "difficulty breathing"],
+      "prevention": ["wear mask", "wash hands", "social distancing", "vaccination"],
+      "treatment": ["rest", "fluids", "seek medical attention if severe"]
+    },
+    "flu": {
+      "symptoms": ["fever", "cough", "sore throat", "runny nose", "body aches", "fatigue"],
+      "prevention": ["wash hands", "avoid close contact", "flu vaccination"],
+      "treatment": ["rest", "fluids", "over-the-counter medications for fever and pain"]
+    }
+  }
+}

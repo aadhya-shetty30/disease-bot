@@ -1,0 +1,27 @@
+version: "3.1"
+
+nlu:
+- intent: greet
+  examples: |
+    - hi
+    - hello
+    - hey
+
+- intent: ask_disease_info
+  examples: |
+    - What are the [symptoms](info_type) of [dengue](disease)?
+    - Tell me [prevention](info_type) methods for [malaria](disease)
+    - How can I [treat](info_type) [typhoid](disease)?
+    - [dengue](disease) [symptoms](info_type)
+    - [malaria](disease) [signs](info_type)
+    - [treatment](info_type) for [cholera](disease)
+    - how to [prevent](info_type) [covid](disease)
+    - Tell me about [flu](disease)
+
+
+- intent: report_symptoms
+  examples: |
+    - I have [fever](symptom) and [joint pain](symptom)
+    - My symptoms are [nausea](symptom), [vomiting](symptom)
+    - I feel [headache](symptom) with [rash](symptom)
+    - Experiencing [chills](symptom) and [sweating](symptom)

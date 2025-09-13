@@ -1,0 +1,42 @@
+version: "3.1"
+
+stories:
+
+# Greeting story
+- story: greet
+  steps:
+    - intent: greet
+    - action: utter_greet
+
+# Goodbye story
+- story: goodbye
+  steps:
+    - intent: goodbye
+    - action: utter_goodbye
+
+# Direct disease information story
+- story: disease information
+  steps:
+    - intent: ask_disease_info
+    - action: action_disease_info
+    - action: utter_ask_followup
+
+# Symptom-based diagnosis story
+- story: report symptoms
+  steps:
+    - intent: report_symptoms
+    - action: action_check_disease
+    - action: utter_ask_followup
+
+# Follow-up story: user wants more info
+- story: user affirms follow-up
+  steps:
+    - intent: affirm
+    - action: action_disease_info
+    - action: utter_ask_followup
+
+# Follow-up story: user does not want more info
+- story: user denies follow-up
+  steps:
+    - intent: deny
+    - action: utter_goodbye

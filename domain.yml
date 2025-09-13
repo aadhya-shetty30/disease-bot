@@ -1,0 +1,54 @@
+version: "3.1"
+
+intents:
+  - greet
+  - goodbye
+  - ask_disease_info
+  - report_symptoms
+  - affirm
+  - deny
+
+entities:
+  - disease
+  - symptom
+  - info_type
+  - possible_diseases
+
+slots:
+  disease:
+    type: text
+    mappings:
+      - type: from_entity
+        entity: disease
+  symptom:
+    type: text
+    mappings:
+      - type: from_entity
+        entity: symptom
+  info_type:
+    type: text
+    mappings:
+      - type: from_entity
+        entity: info_type
+  possible_diseases:
+    type: list
+    mappings:
+      - type: from_entity
+        entity: possible_diseases
+
+actions:
+  - action_disease_info
+  - action_check_disease
+  
+
+responses:
+  utter_greet:
+    - text: "Hey! How can I help you today?"
+  utter_goodbye:
+    - text: "Goodbye! Take care."
+  utter_ask_followup:
+    - text: "Do you want more information about this disease?"
+
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: true
